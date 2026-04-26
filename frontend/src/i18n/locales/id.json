@@ -1,0 +1,49 @@
+{
+  "common": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "contact": "Kontak",
+    "darkMode": "Mode Gelap",
+    "lightMode": "Mode Terang",
+    "language": "Bahasa",
+    "cv": "Unduh CV",
+    "chat": "Chat dengan AI"
+  },
+  "hero": {
+    "title": "Hai, Saya Risdiansyah",
+    "subtitle": "Full Stack Developer & AI Enthusiast",
+    "cta": "Lihat Karya Saya",
+    "description": "Menciptakan solusi digital inovatif dengan teknologi modern"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "skills": "Skill & Teknologi",
+    "experience": "Pengalaman",
+    "education": "Pendidikan"
+  },
+  "projects": {
+    "title": "Proyek Unggulan",
+    "all": "Semua",
+    "filter": "Filter Berdasarkan Kategori",
+    "viewMore": "Lihat Proyek",
+    "viewCode": "Lihat Kode"
+  },
+  "contact": {
+    "title": "Hubungi Saya",
+    "subtitle": "Mari kita bangun sesuatu yang luar biasa bersama",
+    "name": "Nama Lengkap",
+    "email": "Alamat Email",
+    "message": "Pesan Anda",
+    "send": "Kirim Pesan",
+    "success": "Pesan berhasil dikirim!",
+    "error": "Gagal mengirim pesan"
+  },
+  "chat": {
+    "title": "Asisten AI",
+    "placeholder": "Tanyakan apa saja tentang pekerjaan saya...",
+    "send": "Kirim",
+    "clear": "Bersihkan Chat",
+    "thinking": "Berpikir..."
+  }
+}

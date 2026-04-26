@@ -1,0 +1,49 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "language": "Language",
+    "cv": "Download CV",
+    "chat": "Chat with AI"
+  },
+  "hero": {
+    "title": "Hi, I'm Risdiansyah",
+    "subtitle": "Full Stack Developer & AI Enthusiast",
+    "cta": "Explore My Work",
+    "description": "Crafting innovative digital solutions with modern technologies"
+  },
+  "about": {
+    "title": "About Me",
+    "skills": "Skills & Technologies",
+    "experience": "Experience",
+    "education": "Education"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "all": "All",
+    "filter": "Filter by Category",
+    "viewMore": "View Project",
+    "viewCode": "View Code"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something amazing together",
+    "name": "Full Name",
+    "email": "Email Address",
+    "message": "Your Message",
+    "send": "Send Message",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message"
+  },
+  "chat": {
+    "title": "AI Assistant",
+    "placeholder": "Ask me anything about my work...",
+    "send": "Send",
+    "clear": "Clear Chat",
+    "thinking": "Thinking..."
+  }
+}

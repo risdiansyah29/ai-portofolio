@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Glassmorphism effect */
+  .glass {
+    @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-md bg-slate-900/40 border border-white/10 rounded-2xl;
+  }
+
+  /* Neumorphism effect */
+  .neumorphic {
+    @apply rounded-2xl shadow-lg;
+    box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.1),
+                -8px -8px 16px rgba(255, 255, 255, 0.1);
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-500 via-secondary-500 to-accent bg-clip-text text-transparent;
+  }
+
+  /* Smooth button */
+  .btn-smooth {
+    @apply px-6 py-3 rounded-lg font-semibold transition-smooth hover:scale-105 active:scale-95;
+  }
+}
+
+* {
+  @apply box-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply dark:bg-dark-900 dark:text-white transition-smooth;
+}
